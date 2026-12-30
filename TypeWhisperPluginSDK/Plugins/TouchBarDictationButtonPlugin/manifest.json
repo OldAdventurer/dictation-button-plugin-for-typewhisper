@@ -1,0 +1,16 @@
+{
+    "id": "com.jakubadamus.touchbardictationbutton",
+    "name": "Dictation Button Plug-in",
+    "author": "Jakub Adamus",
+    "version": "1.0.0",
+    "minHostVersion": "1.9.1",
+    "minOSVersion": "14.0",
+    "sdkCompatibilityVersion": "v1",
+    "principalClass": "TouchBarDictationButtonPlugin",
+    "description": "Independent plug-in for TypeWhisper on MacBook Pro models with a Touch Bar. Tap the waveform to start and the stop square to finish, or hold to talk. Requires TypeWhisper’s local API server.",
+    "category": "utility",
+    "iconSystemName": "waveform",
+    "locality": "local",
+    "hosting": "local",
+    "requiresAPIKey": false
+}

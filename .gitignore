@@ -1,0 +1,13 @@
+.DS_Store
+._*
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.zip
+*.bundle/
+*.app/
+.env
+.env.*
+/Maintainer-question.md
+/Submission.md
